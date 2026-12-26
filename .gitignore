@@ -1,0 +1,17 @@
+# Environment files (secrets)
+.env
+.env.local
+.env.*.local
+
+# Dependencies (install with composer)
+/vendor
+
+# Logs and caches
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+bootstrap/cache/*
+
+# OS files
+Thumbs.db
+Desktop.ini
